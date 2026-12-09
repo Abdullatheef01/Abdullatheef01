@@ -26,7 +26,7 @@ I'm a Computer Science Engineering student. I like to work with React, Node.js, 
 [![My Skills](https://skillicons.dev/icons?i=nodejs,express&theme=light)](https://skillicons.dev)
 
 ### Databases
-[![My Skills](https://skillicons.dev/icons?i=mongodb,supabase&theme=light)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=mongodb,supabase,mysql&theme=light)](https://skillicons.dev)
 
 ### Tooling
 [![My Skills](https://skillicons.dev/icons?i=firebase,vscode,github,git,npm,sublime,postman,docker,pug,linkedin&theme=light)](https://skillicons.dev)

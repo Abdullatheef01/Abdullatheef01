@@ -32,7 +32,7 @@ I'm a Computer Science Engineering student. I like to work with React, Node.js, 
 [![My Skills](https://skillicons.dev/icons?i=firebase,vscode,github,git,npm,sublime,postman,docker,pug,linkedin&theme=light)](https://skillicons.dev)
 
 ### Deployments
-[![My Skills](https://skillicons.dev/icons?i=vercel,netlify&theme=light)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=vercel,netlify,cloudflare&theme=light)](https://skillicons.dev)
 # 📊 GitHub Stats:
 
 <div align="center">
